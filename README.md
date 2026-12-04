@@ -5,6 +5,28 @@ A dependency-free interactive website based on the supplied four-state Common Da
 ## Open the demo
 Extract the ZIP and open `index.html` in a current Chrome, Edge, Firefox or Safari browser. No build, installation, account or backend is required. You can also deploy the folder to any static website host. Optional Google Fonts fall back to system fonts when offline.
 
+## Display settings — readability update
+- Default document titles are now 16 px (previously 11 px); table text is 14 px (previously 10 px). Secondary text is also enlarged and darkened.
+- Open **Settings** in the left navigation, or the gear button at the top right.
+- Text size: Standard (100%), Large (115%), Extra large (130%), Maximum (150%). These percentages scale the new, larger baseline.
+- Table spacing: Compact, Comfortable (default), Spacious.
+- Higher contrast: darker labels and stronger borders.
+- Changes apply instantly across pages and dialogs, without resetting project data. Display preferences are session-only and return to defaults on reload.
+- Small screens keep the document register inside a horizontally scrollable container; no browser zoom is required.
+
+## Project status dashboard — new in v3
+The demo now opens on **Project status**. Use the sidebar to switch between the dashboard and the drawing register.
+
+- Three live document-control metrics: current construction-ready issues, Shared documents awaiting approval, and Shared documents blocked by missing readiness checks.
+- Discipline breakdown of WIP, Shared, Published/construction and Published/tender revisions, with click-through to the corresponding register.
+- Discipline and simulated-role filters; all totals use only information accessible to the selected role. Site/QS/Approver views cannot expose private WIP or restricted Archive data.
+- Approval gate breakdown and expandable action queue linked to document detail dialogs.
+- Latest accessible formal issue records and a revision retention summary where Archive permission exists.
+- JSON dashboard snapshot export, including metric definitions and scope.
+- Existing display settings apply to dashboard text, dialogs and charts.
+
+**Metric scope:** this dashboard measures document-control readiness, not physical construction completion or schedule performance. Current documents are active revision records (WIP, Shared, Published); pending replacements and current Published issues count separately. Archives are excluded. The dashboard does not invent budget, deadlines, percent-built metrics or a historical trend. A restricted role seeing 100% construction-ready means its accessible records are construction-ready—not that the overall project is complete.
+
 ## Features
 - Searchable register with discipline/status filters and four CDE state filters.
 - Role-specific interface access, discipline-private WIP, Shared coordination/QS and construction-safe Published/A1 access.
@@ -20,7 +42,7 @@ Extract the ZIP and open `index.html` in a current Chrome, Edge, Firefox or Safa
 
 ## Try a complete workflow
 1. The default BIM Coordinator is assigned to Architecture. Only Architecture WIP is visible.
-2. Open **Level 03 — General arrangement**, tick the discipline authoring check, enter a release note and release to Shared.
+2. Open **Drawing register**, then **Level 03 — General arrangement**, tick the discipline authoring check, enter a release note and release to Shared.
 3. As Coordinator, record quality and coordination readiness checks.
 4. Switch to **Project Approver**, open the same drawing, enter a sign-off note and approve for construction.
 5. Switch to **Site Team / Subcontractor**; only current Published/A1 drawings are visible.
@@ -46,6 +68,8 @@ No backend, database, durable audit storage, actual electronic signature, Revit/
 - `index.html` — interface
 - `styles.css` — responsive styling
 - `app.js` — session state, filters, simulated permissions and workflows
+- `settings.js` — session-only display settings
+- `dashboard.js` — data-linked status metrics, discipline breakdowns and drill-downs
 - `sample-drawing.svg` — illustrative floor plan
 - `README.md` — usage and limitations
 - `QA.md` — verification results
