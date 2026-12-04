@@ -54,64 +54,6 @@ Desktop, document detail, tablet and mobile layouts were rendered for visual ins
 
 Not tested: Safari/Firefox/Edge independently, live static hosting, actual Revit/IFC parsing (not included), production authentication or durable backend storage (not included). This is a session-only demonstration.
 
-## Readability update verification
-
-- PASS: Default drawing titles enlarged from 11 to 16 px
-- PASS: Default table text enlarged from 10 to 14 px
-- PASS: Sidebar Settings opens the display menu
-- PASS: Extra-large setting scales drawing titles instantly to 20.8 px
-- PASS: Spacious spacing increases row padding to 24 px
-- PASS: Higher contrast applies across the workspace
-- PASS: Display settings survive navigation without modifying project data
-- PASS: Construction view remains correct with larger text
-- PASS: Reset defaults restores all three display options
-- PASS: Compact spacing reduces padding to 10 px
-- PASS: No page-wide horizontal overflow at 1920px / 100% text
-- PASS: Settings panel has no horizontal clipping at 1920px / 100%
-- PASS: No page-wide horizontal overflow at 1920px / 115% text
-- PASS: Settings panel has no horizontal clipping at 1920px / 115%
-- PASS: No page-wide horizontal overflow at 1920px / 130% text
-- PASS: Settings panel has no horizontal clipping at 1920px / 130%
-- PASS: No page-wide horizontal overflow at 1920px / 150% text
-- PASS: Settings panel has no horizontal clipping at 1920px / 150%
-- PASS: No page-wide horizontal overflow at 1440px / 100% text
-- PASS: Settings panel has no horizontal clipping at 1440px / 100%
-- PASS: No page-wide horizontal overflow at 1440px / 115% text
-- PASS: Settings panel has no horizontal clipping at 1440px / 115%
-- PASS: No page-wide horizontal overflow at 1440px / 130% text
-- PASS: Settings panel has no horizontal clipping at 1440px / 130%
-- PASS: No page-wide horizontal overflow at 1440px / 150% text
-- PASS: Settings panel has no horizontal clipping at 1440px / 150%
-- PASS: No page-wide horizontal overflow at 768px / 100% text
-- PASS: Settings panel has no horizontal clipping at 768px / 100%
-- PASS: No page-wide horizontal overflow at 768px / 115% text
-- PASS: Settings panel has no horizontal clipping at 768px / 115%
-- PASS: No page-wide horizontal overflow at 768px / 130% text
-- PASS: Settings panel has no horizontal clipping at 768px / 130%
-- PASS: No page-wide horizontal overflow at 768px / 150% text
-- PASS: Settings panel has no horizontal clipping at 768px / 150%
-- PASS: No page-wide horizontal overflow at 390px / 100% text
-- PASS: Settings panel has no horizontal clipping at 390px / 100%
-- PASS: No page-wide horizontal overflow at 390px / 115% text
-- PASS: Settings panel has no horizontal clipping at 390px / 115%
-- PASS: No page-wide horizontal overflow at 390px / 130% text
-- PASS: Settings panel has no horizontal clipping at 390px / 130%
-- PASS: No page-wide horizontal overflow at 390px / 150% text
-- PASS: Settings panel has no horizontal clipping at 390px / 150%
-- PASS: No page-wide horizontal overflow at 320px / 100% text
-- PASS: Settings panel has no horizontal clipping at 320px / 100%
-- PASS: No page-wide horizontal overflow at 320px / 115% text
-- PASS: Settings panel has no horizontal clipping at 320px / 115%
-- PASS: No page-wide horizontal overflow at 320px / 130% text
-- PASS: Settings panel has no horizontal clipping at 320px / 130%
-- PASS: No page-wide horizontal overflow at 320px / 150% text
-- PASS: Settings panel has no horizontal clipping at 320px / 150%
-- PASS: Workflow dialog remains usable with enlarged typography
-- PASS: Reload restores session-only display defaults as documented
-- PASS: No JavaScript errors in settings or revised layouts
-
-Screenshots prepared for a batched visual review of the enlarged desktop, drawing detail, settings, mobile default and mobile maximum-text layouts.
-
 ## Project status dashboard verification
 
 - PASS: Project status is the new landing view
@@ -179,6 +121,296 @@ Screenshots prepared for a batched visual review of the enlarged desktop, drawin
 - PASS: Dashboard has no page-wide overflow at 320px / 150% text
 - PASS: No browser JavaScript errors in dashboard filters, charts, queues and exports
 
-Dashboard visual review completed for desktop (1920 px), laptop (1440 px), expanded action queue, tablet (768 px), mobile (390 px), and maximum-text/high-contrast mobile. No blocking overlap, missing chart content or unintended horizontal overflow was found. Sticky filters remain available during scrolling.
+Dashboard layouts reviewed in Chromium.
 
-Combined verification: 47 existing workflow checks, 53 display-settings checks and 64 dashboard checks passed. No browser JavaScript errors in tested flows. No production backend or live deployment verification is claimed.
+## Readability update verification
+
+- PASS: Default drawing titles enlarged from 11 to 16 px
+- PASS: Default table text enlarged from 10 to 14 px
+- PASS: Sidebar Settings opens the display menu
+- PASS: Extra-large setting scales drawing titles instantly to 20.8 px
+- PASS: Spacious spacing increases row padding to 24 px
+- PASS: Higher contrast applies across the workspace
+- PASS: Display settings survive navigation without modifying project data
+- PASS: Construction view remains correct with larger text
+- PASS: Reset defaults restores all three display options
+- PASS: Compact spacing reduces padding to 10 px
+- PASS: No page-wide horizontal overflow at 1920px / 100% text
+- PASS: Settings panel has no horizontal clipping at 1920px / 100%
+- PASS: No page-wide horizontal overflow at 1920px / 115% text
+- PASS: Settings panel has no horizontal clipping at 1920px / 115%
+- PASS: No page-wide horizontal overflow at 1920px / 130% text
+- PASS: Settings panel has no horizontal clipping at 1920px / 130%
+- PASS: No page-wide horizontal overflow at 1920px / 150% text
+- PASS: Settings panel has no horizontal clipping at 1920px / 150%
+- PASS: No page-wide horizontal overflow at 1440px / 100% text
+- PASS: Settings panel has no horizontal clipping at 1440px / 100%
+- PASS: No page-wide horizontal overflow at 1440px / 115% text
+- PASS: Settings panel has no horizontal clipping at 1440px / 115%
+- PASS: No page-wide horizontal overflow at 1440px / 130% text
+- PASS: Settings panel has no horizontal clipping at 1440px / 130%
+- PASS: No page-wide horizontal overflow at 1440px / 150% text
+- PASS: Settings panel has no horizontal clipping at 1440px / 150%
+- PASS: No page-wide horizontal overflow at 768px / 100% text
+- PASS: Settings panel has no horizontal clipping at 768px / 100%
+- PASS: No page-wide horizontal overflow at 768px / 115% text
+- PASS: Settings panel has no horizontal clipping at 768px / 115%
+- PASS: No page-wide horizontal overflow at 768px / 130% text
+- PASS: Settings panel has no horizontal clipping at 768px / 130%
+- PASS: No page-wide horizontal overflow at 768px / 150% text
+- PASS: Settings panel has no horizontal clipping at 768px / 150%
+- PASS: No page-wide horizontal overflow at 390px / 100% text
+- PASS: Settings panel has no horizontal clipping at 390px / 100%
+- PASS: No page-wide horizontal overflow at 390px / 115% text
+- PASS: Settings panel has no horizontal clipping at 390px / 115%
+- PASS: No page-wide horizontal overflow at 390px / 130% text
+- PASS: Settings panel has no horizontal clipping at 390px / 130%
+- PASS: No page-wide horizontal overflow at 390px / 150% text
+- PASS: Settings panel has no horizontal clipping at 390px / 150%
+- PASS: No page-wide horizontal overflow at 320px / 100% text
+- PASS: Settings panel has no horizontal clipping at 320px / 100%
+- PASS: No page-wide horizontal overflow at 320px / 115% text
+- PASS: Settings panel has no horizontal clipping at 320px / 115%
+- PASS: No page-wide horizontal overflow at 320px / 130% text
+- PASS: Settings panel has no horizontal clipping at 320px / 130%
+- PASS: No page-wide horizontal overflow at 320px / 150% text
+- PASS: Settings panel has no horizontal clipping at 320px / 150%
+- PASS: Workflow dialog remains usable with enlarged typography
+- PASS: Reload restores session-only display defaults as documented
+- PASS: No JavaScript errors in settings or revised layouts
+
+Screenshots prepared for a batched visual review of the enlarged desktop, drawing detail, settings, mobile default and mobile maximum-text layouts.
+
+## Three-project update verification
+
+- PASS: Exactly three sample projects are shown
+- PASS: First workspace is Design Consultancy
+- PASS: Consultancy sample includes calculation and specification documents
+- PASS: Consultancy dashboard emphasizes milestone sign-off
+- PASS: Consultancy milestone metric is 2 signed gates of 4
+- PASS: design updates sidebar and breadcrumb
+- PASS: design dashboard uses active-project title
+- PASS: design has project-specific document IDs and drawing numbers
+- PASS: design transmittal IDs are project-specific
+- PASS: design chart series reconcile to document totals
+- PASS: design: coordinator dashboard respects document permissions
+- PASS: design: architecture dashboard respects document permissions
+- PASS: design: structure dashboard respects document permissions
+- PASS: design: mep dashboard respects document permissions
+- PASS: design: approver dashboard respects document permissions
+- PASS: design: qs dashboard respects document permissions
+- PASS: design: site dashboard respects document permissions
+- PASS: design: site sees 2 current construction issues only
+- PASS: design: controller dashboard respects document permissions
+- PASS: design-build updates sidebar and breadcrumb
+- PASS: design-build dashboard uses active-project title
+- PASS: design-build has project-specific document IDs and drawing numbers
+- PASS: design-build transmittal IDs are project-specific
+- PASS: design-build chart series reconcile to document totals
+- PASS: design-build: coordinator dashboard respects document permissions
+- PASS: design-build: architecture dashboard respects document permissions
+- PASS: design-build: structure dashboard respects document permissions
+- PASS: design-build: mep dashboard respects document permissions
+- PASS: design-build: approver dashboard respects document permissions
+- PASS: design-build: qs dashboard respects document permissions
+- PASS: design-build: site dashboard respects document permissions
+- PASS: design-build: site sees 5 current construction issues only
+- PASS: design-build: controller dashboard respects document permissions
+- PASS: build updates sidebar and breadcrumb
+- PASS: build dashboard uses active-project title
+- PASS: build has project-specific document IDs and drawing numbers
+- PASS: build transmittal IDs are project-specific
+- PASS: build chart series reconcile to document totals
+- PASS: build: coordinator dashboard respects document permissions
+- PASS: build: architecture dashboard respects document permissions
+- PASS: build: structure dashboard respects document permissions
+- PASS: build: mep dashboard respects document permissions
+- PASS: build: approver dashboard respects document permissions
+- PASS: build: qs dashboard respects document permissions
+- PASS: build: site dashboard respects document permissions
+- PASS: build: site sees 4 current construction issues only
+- PASS: build: controller dashboard respects document permissions
+- PASS: Switching projects resets scope but preserves display settings
+- PASS: New record is created in selected consultancy workspace
+- PASS: Sidebar project switcher lists three delivery models
+- PASS: Design-only record is absent from Design–Build workspace
+- PASS: Consultancy change is preserved when switching back
+- PASS: Design milestone tracker contains four sample gates
+- PASS: Tracker updates without required notes are blocked
+- PASS: Coordinator sends pending milestone for review
+- PASS: Approver milestone sign-off updates the project KPI
+- PASS: Milestone decision stores actor and note in session history
+- PASS: Design–Build procurement contains three packages
+- PASS: Procurement progresses Ordered to Delivered
+- PASS: Procurement acceptance reduces outstanding packages from three to two
+- PASS: Site role cannot simulate procurement acceptance
+- PASS: Site role records phase completion; phase count updates
+- PASS: Contractor cannot revise externally issued client baseline
+- PASS: Contractor can create revisions of its own published shop drawings
+- PASS: Build Only document uses its project-labeled sample preview
+- PASS: Build Only includes three sample RFIs
+- PASS: Coordinator records required text response to an open RFI
+- PASS: Coordinator cannot close an answered RFI without Approver role
+- PASS: RFI closure reduces outstanding RFIs from two to one
+- PASS: QS can submit a draft VO for approval
+- PASS: QS cannot approve the submitted VO
+- PASS: Approver VO action reduces pending variations from two to one
+- PASS: BOQ tracker shows contract, measured and difference for each quantity
+- PASS: BOQ quantity difference is calculated correctly (+8 m³)
+- PASS: BOQ differences are numeric; different units are not incorrectly summed
+- PASS: Mismatched quantity can be flagged, not verified
+- PASS: Matching BOQ quantity can be verified
+- PASS: Site Team cannot verify BOQ or approve contract changes
+- PASS: Linked tracker documents are checked against role access
+- PASS: Dashboard export identifies the selected project and delivery model
+- PASS: Exported documents contain only the selected project's role-accessible records
+- PASS: Dashboard export includes updated selected-project tracker snapshot
+- PASS: Design–Build tracker changes survive project switching
+- PASS: Design–Build does not inherit Build Only RFI records
+- PASS: Consultancy milestone history remains isolated and preserved
+- PASS: CSV register export does not include records from other projects
+- PASS: Reload restores clean initial project data and tracker statuses
+- PASS: design: desktop has no page-wide horizontal overflow
+- PASS: design: mobile has no page-wide horizontal overflow
+- PASS: design-build: desktop has no page-wide horizontal overflow
+- PASS: design-build: mobile has no page-wide horizontal overflow
+- PASS: build: desktop has no page-wide horizontal overflow
+- PASS: build: mobile has no page-wide horizontal overflow
+- PASS: Three-project dashboard no overflow at 1440px / 100% text
+- PASS: BOQ tracker no horizontal clipping at 1440px / 100% text
+- PASS: Three-project dashboard no overflow at 1440px / 130% text
+- PASS: BOQ tracker no horizontal clipping at 1440px / 130% text
+- PASS: Three-project dashboard no overflow at 1440px / 150% text
+- PASS: BOQ tracker no horizontal clipping at 1440px / 150% text
+- PASS: Three-project dashboard no overflow at 768px / 100% text
+- PASS: BOQ tracker no horizontal clipping at 768px / 100% text
+- PASS: Three-project dashboard no overflow at 768px / 130% text
+- PASS: BOQ tracker no horizontal clipping at 768px / 130% text
+- PASS: Three-project dashboard no overflow at 768px / 150% text
+- PASS: BOQ tracker no horizontal clipping at 768px / 150% text
+- PASS: Three-project dashboard no overflow at 390px / 100% text
+- PASS: BOQ tracker no horizontal clipping at 390px / 100% text
+- PASS: Three-project dashboard no overflow at 390px / 130% text
+- PASS: BOQ tracker no horizontal clipping at 390px / 130% text
+- PASS: Three-project dashboard no overflow at 390px / 150% text
+- PASS: BOQ tracker no horizontal clipping at 390px / 150% text
+- PASS: Three-project dashboard no overflow at 320px / 100% text
+- PASS: BOQ tracker no horizontal clipping at 320px / 100% text
+- PASS: Three-project dashboard no overflow at 320px / 130% text
+- PASS: BOQ tracker no horizontal clipping at 320px / 130% text
+- PASS: Three-project dashboard no overflow at 320px / 150% text
+- PASS: BOQ tracker no horizontal clipping at 320px / 150% text
+- PASS: Mobile project selection remains available through sidebar icon
+- PASS: Project-selection dialog remains readable at 320px / 150% text
+- PASS: No JavaScript errors during project switching, all tracker actions and exports
+- PASS: sample-design.svg is valid XML and watermarked as nonconstruction sample
+- PASS: sample-design-build.svg is valid XML and watermarked as nonconstruction sample
+- PASS: sample-build.svg is valid XML and watermarked as nonconstruction sample
+
+Three-project layouts reviewed in Chromium.
+
+## Staff roster and assignments — v5
+
+Roster checked against the supplied image: all 11 IDs, names, sex, positions and source group allocations match.
+
+- PASS: 11 distinct source staff IDs
+- PASS: Environmental Engineer position and source QS group preserved
+- PASS: Two deputies remain source-ungrouped
+- PASS: Named document owners in design
+- PASS: Named tracker owners in design
+- PASS: Identity and permission mapping design / S0037
+- PASS: Identity and permission mapping design / S0114
+- PASS: Identity and permission mapping design / S0759
+- PASS: Identity and permission mapping design / S0798
+- PASS: Identity and permission mapping design / S0939
+- PASS: Identity and permission mapping design / S0004
+- PASS: Identity and permission mapping design / S0179
+- PASS: Identity and permission mapping design / S0906
+- PASS: Identity and permission mapping design / S0316
+- PASS: Identity and permission mapping design / S0900
+- PASS: Identity and permission mapping design / S0682
+- PASS: Named document owners in design-build
+- PASS: Named tracker owners in design-build
+- PASS: Identity and permission mapping design-build / S0037
+- PASS: Identity and permission mapping design-build / S0114
+- PASS: Identity and permission mapping design-build / S0759
+- PASS: Identity and permission mapping design-build / S0798
+- PASS: Identity and permission mapping design-build / S0939
+- PASS: Identity and permission mapping design-build / S0004
+- PASS: Identity and permission mapping design-build / S0179
+- PASS: Identity and permission mapping design-build / S0906
+- PASS: Identity and permission mapping design-build / S0316
+- PASS: Identity and permission mapping design-build / S0900
+- PASS: Identity and permission mapping design-build / S0682
+- PASS: Named document owners in build
+- PASS: Named tracker owners in build
+- PASS: Identity and permission mapping build / S0037
+- PASS: Identity and permission mapping build / S0114
+- PASS: Identity and permission mapping build / S0759
+- PASS: Identity and permission mapping build / S0798
+- PASS: Identity and permission mapping build / S0939
+- PASS: Identity and permission mapping build / S0004
+- PASS: Identity and permission mapping build / S0179
+- PASS: Identity and permission mapping build / S0906
+- PASS: Identity and permission mapping build / S0316
+- PASS: Identity and permission mapping build / S0900
+- PASS: Identity and permission mapping build / S0682
+- PASS: Directory displays 11 rows
+- PASS: Staff ID search works
+- PASS: Source group filter works
+- PASS: Project role allocation saved
+- PASS: Role allocations isolated across projects
+- PASS: Active identity removal blocked
+- PASS: Removal of document owner blocked
+- PASS: Author discipline changes blocked while active docs assigned
+- PASS: Unassigned nonactive staff can be removed
+- PASS: Removed identity cannot be selected
+- PASS: Coordinator can edit WIP owner
+- PASS: Same-discipline owner assignment saved
+- PASS: Owner assignment stores actor ID
+- PASS: Document assignment isolation
+- PASS: Published owner locked
+- PASS: External baseline owner locked
+- PASS: Task assignment saves named owner
+- PASS: Task assignment audit stores actor ID
+- PASS: QS cannot save project team
+- PASS: Task ownership does not grant QS milestone signoff authority
+- PASS: Assignment JSON has current project and full staff roster
+- PASS: Assignment export has selected identity
+- PASS: Identity picker excludes removed team member
+- PASS: Named actor dialog applies role
+- PASS: Staff page contained at 1440 / 100
+- PASS: Named dashboard contained at 1440 / 100
+- PASS: Staff page contained at 1440 / 130
+- PASS: Named dashboard contained at 1440 / 130
+- PASS: Staff page contained at 1440 / 150
+- PASS: Named dashboard contained at 1440 / 150
+- PASS: Staff page contained at 768 / 100
+- PASS: Named dashboard contained at 768 / 100
+- PASS: Staff page contained at 768 / 130
+- PASS: Named dashboard contained at 768 / 130
+- PASS: Staff page contained at 768 / 150
+- PASS: Named dashboard contained at 768 / 150
+- PASS: Staff page contained at 390 / 100
+- PASS: Named dashboard contained at 390 / 100
+- PASS: Staff page contained at 390 / 130
+- PASS: Named dashboard contained at 390 / 130
+- PASS: Staff page contained at 390 / 150
+- PASS: Named dashboard contained at 390 / 150
+- PASS: Staff page contained at 320 / 100
+- PASS: Named dashboard contained at 320 / 100
+- PASS: Staff page contained at 320 / 130
+- PASS: Named dashboard contained at 320 / 130
+- PASS: Staff page contained at 320 / 150
+- PASS: Named dashboard contained at 320 / 150
+- PASS: Reload resets demo assignments and identity
+- PASS: No staff-feature JavaScript errors
+
+## Final v5 handover
+
+- 379 automated checks passed (287 existing-feature regressions and 92 staff-feature checks).
+- Nine additional mobile hero-width and overflow checks passed after correcting the staff summary layout.
+- Source roster verified against the uploaded image: 11 entries, not 10.
+- Desktop roster, task dialog, document detail, display settings and mobile dashboard reviewed visually. Mobile staff summary corrected and rechecked at standard and maximum text sizes.
+- JavaScript syntax checks passed. No browser JavaScript errors in automated tests.
+- Not independently tested in Firefox, Safari or Edge. No production authentication or persistent backend is included.

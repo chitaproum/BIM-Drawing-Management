@@ -1,75 +1,71 @@
-# Forma CDE — BIM drawing management demo
-
-A dependency-free interactive website based on the supplied four-state Common Data Environment flow. All names, project data, drawings and issue codes are illustrative.
+# Forma CDE — Staff-assigned three-project BIM demo (v5)
 
 ## Open the demo
-Extract the ZIP and open `index.html` in a current Chrome, Edge, Firefox or Safari browser. No build, installation, account or backend is required. You can also deploy the folder to any static website host. Optional Google Fonts fall back to system fonts when offline.
+Extract the ZIP and open `index.html` in a current browser. No installation, server, build or account required. Internet is optional for fonts. All project names, numbers, documents, trackers and quantities are illustrative sample data.
 
-## Display settings — readability update
-- Default document titles are now 16 px (previously 11 px); table text is 14 px (previously 10 px). Secondary text is also enlarged and darkened.
-- Open **Settings** in the left navigation, or the gear button at the top right.
-- Text size: Standard (100%), Large (115%), Extra large (130%), Maximum (150%). These percentages scale the new, larger baseline.
-- Table spacing: Compact, Comfortable (default), Spacious.
-- Higher contrast: darker labels and stronger borders.
-- Changes apply instantly across pages and dialogs, without resetting project data. Display preferences are session-only and return to defaults on reload.
-- Small screens keep the document register inside a horizontally scrollable container; no browser zoom is required.
+## Staff directory and demo assignments — new in v5
+The source image contains **11 staff entries**. IDs, names, sex, positions and the supplied Architect/QS/Structure/MEP groups are transcribed as supplied. The two ungrouped Deputy Heads are labeled **Ungrouped (source)**; their department is not inferred.
 
-## Project status dashboard — new in v3
-The demo now opens on **Project status**. Use the sidebar to switch between the dashboard and the drawing register.
+Use **Staff & assignments** to search the directory and manage the active project's team. **Staff** at the top right, the dashboard member selector and each row's **Act as** button select a named demo identity. The existing role selector picks the first available team member with that demo role.
 
-- Three live document-control metrics: current construction-ready issues, Shared documents awaiting approval, and Shared documents blocked by missing readiness checks.
-- Discipline breakdown of WIP, Shared, Published/construction and Published/tender revisions, with click-through to the corresponding register.
-- Discipline and simulated-role filters; all totals use only information accessible to the selected role. Site/QS/Approver views cannot expose private WIP or restricted Archive data.
-- Approval gate breakdown and expandable action queue linked to document detail dialogs.
-- Latest accessible formal issue records and a revision retention summary where Archive permission exists.
-- JSON dashboard snapshot export, including metric definitions and scope.
-- Existing display settings apply to dashboard text, dialogs and charts.
+Each project has independent membership and simulated-role allocations. All staff are initially included in all three projects for demonstration. Initial allocations and assignments are **sample choices, not confirmed employment duties or project participation**. In particular, the Environmental Engineer's Site Team persona is a demo permission mapping, not a changed professional position.
 
-**Metric scope:** this dashboard measures document-control readiness, not physical construction completion or schedule performance. Current documents are active revision records (WIP, Shared, Published); pending replacements and current Published issues count separately. Archives are excluded. The dashboard does not invent budget, deadlines, percent-built metrics or a historical trend. A restricted role seeing 100% construction-ready means its accessible records are construction-ready—not that the overall project is complete.
+- A Coordinator, Approver or Document Controller may save team membership and demo-role assignments.
+- The active member cannot be removed. Assignments to absent staff are blocked; team removal is blocked while that staff member owns documents or tracker records. Clear/reassign those responsibilities first.
+- Editable WIP/Shared document owners may be assigned to a project staff member with the same simulated authoring discipline. Published, Archived and external baseline owners are locked.
+- Tracker owners can be assigned to active team members. Assignment alone never grants approval or other permissions. Tracker action permissions continue to follow the selected persona.
+- Staff names and IDs are recorded in new document and tracker audit actions and formal issues. Historical sample actors are seeded with the listed staff; client-issued records keep Client Design Team ownership.
+- Search and group filters, current-team counts, scoped document/task workloads and JSON assignment export are included.
+- All staff/project/assignment changes are session-only and reset on reload. No authentication, payroll, HR integration or notification delivery is included.
 
-## Features
-- Searchable register with discipline/status filters and four CDE state filters.
-- Role-specific interface access, discipline-private WIP, Shared coordination/QS and construction-safe Published/A1 access.
-- Add documents and optionally attach a local file (up to 25 MB). Bytes remain in browser memory, downloadable in the same session; no parsing or server upload.
-- Discipline authoring check and release from WIP to Shared (S1 or S2).
-- BIM Coordinator quality/coordination readiness checks, followed by Project Approver sign-off and publication (A1 construction or A2 tender).
-- Locked formal issues and downloadable transmittal text records created at publication.
-- New WIP revisions from Published; prior Published issue stays current until replacement is approved, then is automatically archived.
-- Read-only revision archive, state-change history and role-filtered activity trail.
-- CSV register export and JSON transmittal export.
-- Sample 2D SVG preview and download, explicitly marked illustrative, not extracted from source files.
-- Responsive desktop/tablet/mobile interface, keyboard shortcuts and accessible dialogs.
+## Three switchable project samples
+Use the three project cards above the dashboard, or the project switcher in the left sidebar. The switcher remains available as an icon on mobile.
 
-## Try a complete workflow
-1. The default BIM Coordinator is assigned to Architecture. Only Architecture WIP is visible.
-2. Open **Drawing register**, then **Level 03 — General arrangement**, tick the discipline authoring check, enter a release note and release to Shared.
-3. As Coordinator, record quality and coordination readiness checks.
-4. Switch to **Project Approver**, open the same drawing, enter a sign-off note and approve for construction.
-5. Switch to **Site Team / Subcontractor**; only current Published/A1 drawings are visible.
-6. Test supersession: as Architecture Designer, create a new WIP revision from the Published **Level 02 — General arrangement**. Complete steps 2–4. The old Published revision moves to Archive only when its replacement is formally published.
-7. Use Document Controller or Coordinator to inspect archived revisions and historical transmittals.
+| Project | Delivery type | Demonstrated focus |
+| --- | --- | --- |
+| Riverside Tower | Design Consultancy | Design calculations, specifications, drawing approvals and design milestone sign-off |
+| Harbour Exchange | Design–Build | Design development, procurement packages, construction phase tracking and delivery milestones |
+| Civic Library | Build Only | Client-issued drawings, contractor shop drawings, RFIs, Variation Orders (VOs) and BOQ quantity verification |
 
-## Roles
-- Architecture/Structure/MEP Designer: own-discipline WIP, create/revise/share; cross-discipline Shared and Published.
-- BIM Coordinator: Architecture authoring rights; cross-discipline Shared readiness checks; Published and Archive access.
-- Project Approver: Shared review, publication once both checks are recorded; Published; no WIP.
-- Quantity Surveyor: Shared for preliminary cost/quantity estimates and Published; no WIP or Archive.
-- Site Team/Subcontractor: current Published/A1 only; no tender, Shared, WIP or archived drawings. Historical A1 transmittals remain clearly marked as historical records, not current construction issue authority.
-- Document Controller: Shared, Published, Archive and transmittals; no private WIP or approval rights.
+Each project has **separate** documents, revision histories, transmittals, activity and tracker records. Switching projects preserves its changes within the current browser session; a reload resets all three. Display size and contrast remain active when switching. The named identity is retained if assigned to the destination project; its destination-project demo role applies. Otherwise an available team identity is selected. Document and dashboard filters reset on project change to avoid stale scope.
 
-## Important boundaries
-**This is a front-end demonstration, not a secure production CDE.** Role switching simulates permissions in the interface; all sample records remain visible in the JavaScript source. Changes, selected file bytes, approvals and history live in memory and reset on reload. Do not use passwords or sensitive project files.
+## Project workflow trackers
+Open the project-specific tracker buttons on the dashboard, or **Project workflow** in the sidebar.
 
-No backend, database, durable audit storage, actual electronic signature, Revit/IFC geometry parsing, clash detection engine, quantity calculation, email delivery, malware scanning or production authentication is included. Checkboxes and sign-off notes simulate approval. Transmittals are not legally signed documents. Status codes are illustrative and must be adapted to your BIM execution plan and contractual information standard. This is not certified ISO 19650 software.
+- Design milestones: review and sign-off gates. The Approver can record sign-off for a milestone marked In review. The Coordinator can advance a pending milestone to review. These are simulated project gates, separate from document publication.
+- Procurement: Ordered → Delivered → Accepted, with supplier, dates and notes. Coordinator, Controller and Approver can record the next sample status.
+- Construction phases: Planned → In progress → Complete. Coordinator, Site Team and Approver can record the next status. Phase counts are not weighted physical progress percentages.
+- RFIs: Open → Answered → Closed. Coordinator/Approver can record an answer; Approver can close an answered RFI. Actual text is recorded in a required note. Site Team views replies but cannot simulate design approval.
+- VOs: Draft → Submitted → Approved. Coordinator/Controller/QS can submit; Approver can approve, with a required note. No real contractual authority or costing is implied.
+- BOQ verification: contract quantity versus sample measured quantity, units and computed difference. QS/Coordinator/Approver can verify a matching quantity or flag a discrepancy. A discrepancy cannot be marked Verified. No costs, rates or contract values are fabricated.
 
-`IFC` as a file extension means Industry Foundation Classes; “Issued for Construction” is an issue purpose. These are separate concepts.
+Tracker updates use a required note, change the dashboard instantly and append project activity. All tracker records are shared sample metadata across roles in this demo. Document links obey the existing document access rules. The discipline filter applies to document-readiness metrics only; delivery trackers are clearly marked project-wide and independent of that filter.
+
+The sample status date is **4 December 2026**; dates are illustrative, not a live scheduling system.
+
+## Preserved CDE features
+- WIP (discipline-private) → Shared (coordination/QS) → Published (formal approval).
+- Superseded records are automatically Archived only when a replacement issue is published.
+- Role-filtered document register, search, status/discipline filters, formal transmittals, current construction view and revision archive.
+- Readiness gates and required approval sign-off; immutable published issues in the UI.
+- Build Only client-issued baseline documents are explicitly marked external and cannot be revised by the contractor. Contractor shop documents may follow the normal CDE revision workflow.
+- Local file attachments up to 25 MB, downloadable unchanged within the session. No server upload or geometry parsing.
+- Dashboard metrics and click-through discipline charts calculated from accessible document records. JSON export includes active project metadata and its tracker snapshot; CSV export includes active-project documents only.
+- Display Settings: Standard/Large/Extra-large/Maximum (100/115/130/150%), compact/comfortable/spacious table rows, higher contrast. Settings apply to all three projects and dialogs.
+
+## Demo boundaries
+This is a front-end demo, not a secure production CDE or an engineering/contractual tool. Role switching simulates UI permissions. All sample data are visible in source code. No backend, database, durable audit storage, real authentication, e-signature, clash detection, quantity extraction from BIM, live programme, notifications or certified ISO 19650 implementation is included. Do not use confidential data.
+
+Every preview is an illustrative 2D SVG, not extracted from Revit/IFC and not for construction. The same schematic is adapted and labeled for each project. No real signed construction drawings are provided. “IFC” as a file extension means Industry Foundation Classes; Issued for Construction is a distinct issue purpose.
+
+Dashboard readiness is a document metric, not physical project completion: current Published/A1 records divided by all accessible current revision records, excluding Archive. Pending replacements count separately. Role restrictions can produce a 100% scoped readiness figure without indicating overall completion.
 
 ## Files
-- `index.html` — interface
-- `styles.css` — responsive styling
-- `app.js` — session state, filters, simulated permissions and workflows
+- `index.html`, `styles.css` — responsive interface
+- `app.js` — document workflow and simulated access
 - `settings.js` — session-only display settings
-- `dashboard.js` — data-linked status metrics, discipline breakdowns and drill-downs
-- `sample-drawing.svg` — illustrative floor plan
-- `README.md` — usage and limitations
-- `QA.md` — verification results
+- `dashboard.js` — data-linked document status dashboard
+- `projects.js` — three isolated project samples and project workflow trackers
+- `staff.js` — source staff roster, simulated identity and project/document/task assignments
+- `sample-design.svg`, `sample-design-build.svg`, `sample-build.svg`, `sample-drawing.svg` — illustrative previews (original retained as startup fallback)
+- `QA.md` — checks completed for this version
